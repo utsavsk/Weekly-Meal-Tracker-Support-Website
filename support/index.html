@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support – Weekly Meal Tracker</title>
+  <meta name="description" content="Help and contact for Weekly Meal Tracker: answers to common questions and a form to reach the developer.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1412" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/favicon.png" alt="" width="32" height="32">Weekly Meal Tracker</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="./" aria-current="page">Support</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="prose">
+    <h1>Support</h1>
+    <p class="lead">Need help, found a bug or have an idea? Check the answers below, or send a message and I'll get back to you.</p>
+
+    <h2>Common questions</h2>
+    <details>
+      <summary>Where is my data stored?</summary>
+      <p>Only on your device. There's no account and no server. To keep a copy somewhere else, save a backup file now and then in Settings › Back up.</p>
+    </details>
+    <details>
+      <summary>How do I move my data to a new phone?</summary>
+      <p>On the old phone, go to Settings › Back up and save the file to iCloud Drive, Files or anywhere you can reach from the new phone. On the new phone, install the app and choose Settings › Restore from backup. Progress photos are included only if you choose to include them when you back up.</p>
+    </details>
+    <details>
+      <summary>A food I eat isn't in the app.</summary>
+      <p>Search for it, then tap Create a food. Take a photo of the nutrition label and the app fills in the numbers; you only type what it couldn't read. For home-made dishes, choose Type it in, or build a recipe from its ingredients in Foods.</p>
+    </details>
+    <details>
+      <summary>Scanning a barcode says "Product not found".</summary>
+      <p>Over 400,000 US products are built in, and others are looked up in Open Food Facts when you're online. If a pack isn't in either, tap Add this food and photograph its label; the next scan of that barcode will find it. You can also add the product to Open Food Facts so it works for everyone.</p>
+    </details>
+    <details>
+      <summary>The label reading got a number wrong.</summary>
+      <p>Tap Edit to change any value before saving, or Retake photo. A sharp photo, taken straight on with the whole table in view and no glare, reads best. Labels with "per 100 g" and "per serving" columns use the per-serving column.</p>
+    </details>
+    <details>
+      <summary>A built-in food's numbers look wrong.</summary>
+      <p>Open the food and tap "Something wrong? Fix a value". Your correction is used from then on. Days you already logged keep their numbers.</p>
+    </details>
+    <details>
+      <summary>How are my targets worked out?</summary>
+      <p>Type your own in Settings › Daily targets, or tap "Work them out for me" there, which starts from your height, weight, age, activity and goal. After two weeks of logging and weighing in, the app estimates what you actually burn, and a weekly check-in can suggest a new target. Nothing changes until you tap.</p>
+    </details>
+    <details>
+      <summary>Why do my targets go up on some days?</summary>
+      <p>If you use Weekly Gym Planner, or turn on "Count Apple Health workouts", targets go up a little on training days. Turn this off in Settings › Other apps › Adjust targets on training days.</p>
+    </details>
+    <details>
+      <summary>The widgets, Siri or Apple Watch don't show my numbers.</summary>
+      <p>They read a small summary the app keeps on your phone, so "Share with my other apps" in Settings needs to be on. Open the app once after turning it on. Install the watch app from the Watch app on your iPhone.</p>
+    </details>
+    <details>
+      <summary>How do I connect or disconnect Apple Health?</summary>
+      <p>Turn "Save food and water" on or off in the app's Settings. To change exactly what the app may read or write, open the Health app, tap your profile picture, then Apps › Weekly Meal Tracker.</p>
+    </details>
+    <details>
+      <summary>How do I delete my data?</summary>
+      <p>Deleting the app removes everything it stored on that device. If you saved backup files, delete those too. Data already saved to Apple Health can be removed in the Health app.</p>
+    </details>
+
+    <h2 id="contact">Contact</h2>
+    <form class="form" action="https://formspree.io/f/xdkgvpar" method="POST">
+      <label>Your name
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label>Your email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Message
+        <textarea name="message" rows="6" placeholder="What happened, and which device and iOS version you're on" required></textarea>
+      </label>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="Weekly Meal Tracker support">
+      <div><button class="button" type="submit">Send message</button></div>
+      <p class="small">Your message is delivered through Formspree and used only to reply to you. See the <a href="../privacy/#website">privacy policy</a>.</p>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Utsav Kattel</span>
+    <span><a href="../">Home</a> · <a href="../privacy/">Privacy Policy</a></span>
+  </div>
+</footer>
+</body>
+</html>
